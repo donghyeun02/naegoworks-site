@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Naego Works 내고웍스</title>
-<meta name="description" content="Naego Works(내고웍스)는 작고 단단한 모바일 게임을 만드는 1인 게임 스튜디오입니다. 미로성, 작당모의. Naego Works is an independent mobile game studio in South Korea.">
+<meta name="description" content="Naego Works(내고웍스)는 작고 단단한 모바일 게임을 만드는 1인 게임 스튜디오입니다. 미로성, 작당모의, 팩토릭. Naego Works is an independent mobile game studio in South Korea.">
 <meta property="og:title" content="Naego Works 내고웍스">
 <meta property="og:description" content="작고 단단한 모바일 게임을 만드는 1인 게임 스튜디오">
 <meta property="og:image" content="https://naegoworks.com/maze-keep-banner.jpg">
@@ -105,6 +105,13 @@
   .split .caption b { color: var(--g); font-weight: 700; }
   .scrolly.maze { --g: #3f8f2c; }
   .scrolly.jakdang { --g: #3d7fb3; }
+  .scrolly.factoric { --g: #c2500c; }
+  @media (prefers-color-scheme: dark) { .scrolly.factoric { --g: #ff8a3d; } }
+  .split .phone {
+    display: block; width: auto; height: clamp(420px, 46vw, 600px); aspect-ratio: 554 / 1200; margin: 0 auto;
+    border-radius: 36px; border: 6px solid #2a2a2e; background: #101018;
+    box-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.55);
+  }
   .wide { max-width: 980px; margin: 0 auto 28px; text-align: center; }
   .wide .shot { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 420; margin-top: 32px; border-radius: 28px; }
   .scrolly.maze { --scene-bg: linear-gradient(180deg, #d9efbd, #9fd685); }
@@ -184,6 +191,7 @@
     <a class="logo" href="#"><img src="brand/naego-mark.png" alt="" width="28" height="28">Naego Works</a>
     <a class="item" href="#maze-keep">미로성</a>
     <a class="item" href="#jakdang">작당모의</a>
+    <a class="item" href="#factoric">팩토릭</a>
     <a class="item" href="#contact">문의</a>
   </nav>
 </header>
@@ -201,6 +209,7 @@
     <div class="icons">
       <a href="#maze-keep"><img src="maze-keep.png" alt="미로성" width="112" height="112"></a>
       <a href="#jakdang"><img src="jakdang.png" alt="작당모의" width="112" height="112"></a>
+      <a href="#factoric"><img src="factoric.png" alt="팩토릭" width="112" height="112"></a>
     </div>
   </section>
 
@@ -258,6 +267,31 @@
     </article>
   </section>
 
+  <section class="tile gray scrolly factoric" id="factoric" aria-labelledby="factoric-title">
+    <div class="split flip">
+      <div class="copy">
+        <h2 id="factoric-title">팩토릭</h2>
+        <p class="sub">기계를 놓고, 벨트를 잇고, 돌려 보다.</p>
+        <p class="lead"><b>설계하고</b>, 짓고, <b>돌려 보는</b><br>공장 설계 퍼즐 14스테이지</p>
+      </div>
+      <img class="phone" src="factoric-scene.jpg" alt="팩토릭 첫 화면. 로고 아래에서 기계 두 줄이 부품을 만들고, 아래에 시작하기·스테이지·설정 버튼이 있는 모습" width="554" height="1200" loading="lazy">
+    </div>
+    <article class="appcard">
+      <a href="factoric/" tabindex="-1" aria-hidden="true"><img class="banner" src="factoric-banner.jpg" alt="" width="1024" height="500" loading="lazy"></a>
+      <div class="row">
+        <img class="icon" src="factoric.png" alt="팩토릭 앱 아이콘" width="112" height="112">
+        <div>
+          <h3>팩토릭 · Factoric</h3>
+          <p>공장 설계 퍼즐 · iOS · Android</p>
+        </div>
+        <div class="ctas">
+          <span class="badge">출시 준비 중</span>
+          <a class="pill line" href="factoric/">개인정보 · 지원</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
   <section class="tile" id="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">문의</h2>
     <p class="sub">무엇이든 편하게 메일 주세요.</p>
@@ -283,7 +317,7 @@
 
 <footer>
   <div class="wrap">
-    <p class="say">미로성은 앱 설치 없이 토스에서 바로 할 수 있습니다. 작당모의는 2026년 12월 6일에 서비스를 종료합니다.</p>
+    <p class="say">미로성은 앱 설치 없이 토스에서 바로 할 수 있습니다. 작당모의는 2026년 12월 6일에 서비스를 종료합니다. 팩토릭은 iOS·Android 출시를 준비하고 있습니다.</p>
     <dl>
       <dt>상호 · Name</dt><dd>내고웍스 (Naego Works)</dd>
       <dt>대표 · Founder</dt><dd>신동현 (Donghyeon Shin)</dd>
@@ -291,7 +325,7 @@
     </dl>
     <div class="legal">
       <span>Copyright © 2026 Naego Works. All rights reserved.</span>
-      <span><a href="maze-keep/">미로성 개인정보 처리방침</a></span>
+      <span><a href="maze-keep/">미로성 개인정보 처리방침</a> · <a href="factoric/">팩토릭 개인정보 처리방침</a></span>
     </div>
   </div>
 </footer>
